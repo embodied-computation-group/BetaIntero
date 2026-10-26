@@ -1,0 +1,43 @@
+.Rproj.user
+.Rhistory
+.RData
+.Ruserdata
+osf/
+STAN models/
+Figures/
+/docs/
+/docs2/
+docs/Interoceptive_Belief_Questionnaire_Corrected.docx
+docs/Demographic_Table_APA.docx
+scripts/plotsqq.R
+
+# Ignore R serialized model objects
+*.rds
+
+# Ignore natcomms_revision outputs
+scripts/natcomms_revision/hrd_logit/results/
+scripts/natcomms_revision/metacognition/results/
+scripts/natcomms_revision/blinding/results/
+
+# Ignore Python artifacts
+__pycache__/
+.venv/
+*.pyc
+
+# Ignore temporary files
+*.pdf
+*.html
+*.docx
+# Trial-level and raw participant data (kept locally and on cortex, not in the repo)
+data/*_trial_level_data.csv
+data/cleaned/
+data/sub_*/
+
+# Journal-submission TIFFs are kept locally only
+*.tif
+*.tiff
+
+# Compiled Stan executables (cmdstanr rebuilds them from the .stan files)
+scripts/stanmodels/**
+!scripts/stanmodels/**/
+!scripts/stanmodels/**/*.stan
