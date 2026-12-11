@@ -2394,7 +2394,7 @@ plot_rev = function(){
   library(patchwork)
   p2 = alpha2|beta2|lapse2
   
-  ggsave(here::here("figures","revisions","plot2_revisionRRST_v2.tiff"),p1, height = 8, width = 9, units = "in", dpi = 400)
+  ggsave(here::here("figures","revisions","plot2_revisionRRST_v2.tiff"),p2, height = 8, width = 9, units = "in", dpi = 400)
   
   # legend:
   
